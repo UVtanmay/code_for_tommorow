@@ -1,0 +1,92 @@
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding: 10px;
+  user-select: none;
+}
+
+.page-numbers {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+}
+
+.number-btn {
+  background-color: #b2becd;
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+}
+
+.number-btn:hover:not(.active) {
+  background-color: #94a3b8;
+  transform: translateY(-2px);
+}
+
+.number-btn.active {
+  background-color: #ffffff;
+  color: #475569;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transform: scale(1.05);
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.arrow-btn {
+  background-color: transparent;
+  color: #94a3b8;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.arrow-btn:hover:not(:disabled) {
+  background-color: rgba(148, 163, 184, 0.1);
+  color: #475569;
+  transform: translateY(-1px);
+}
+
+.arrow-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.pagination-ellipsis {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #94a3b8;
+  width: 32px;
+  text-align: center;
+  display: inline-block;
+}
+
+@media (max-width: 480px) {
+  .pagination-container {
+    gap: 8px;
+  }
+  .pagination-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 0.85rem;
+  }
+  .page-numbers {
+    gap: 6px;
+  }
+}
